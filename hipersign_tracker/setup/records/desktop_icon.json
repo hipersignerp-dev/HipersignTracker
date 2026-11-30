@@ -1,0 +1,29 @@
+[
+ {
+  "app": "hipersign_tracker",
+  "bg_color": "blue",
+  "docstatus": 0,
+  "hidden": 0,
+  "icon_type": "Link",
+  "idx": 0,
+  "label": "HiperTracker",
+  "link_to": "HiperTracker",
+  "link_type": "Workspace Sidebar",
+  "logo_url": "/assets/hipersign_tracker/images/hipertracker-logo.png",
+  "name": "HiperTracker",
+  "restrict_removal": 0,
+  "roles": [
+   {
+    "role": "System Manager"
+   },
+   {
+    "role": "HiperTracker Manager"
+   },
+   {
+    "role": "HiperTracker User"
+   }
+  ],
+  "sidebar": "HiperTracker",
+  "standard": 0
+ }
+]

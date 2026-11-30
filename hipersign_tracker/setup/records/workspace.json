@@ -1,0 +1,176 @@
+[
+ {
+  "app": "hipersign_tracker",
+  "charts": [],
+  "content": "[{\"id\": \"htconsole1\", \"type\": \"custom_block\", \"data\": {\"custom_block_name\": \"HiperTracker Console\", \"col\": 12}}, {\"id\": \"htsp1\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"htHead04\", \"type\": \"header\", \"data\": {\"text\": \"\\u003cspan class=\\\"h4\\\"\\u003e\\u003cb\\u003eTrip plans\\u003c/b\\u003e\\u003c/span\\u003e\", \"col\": 12}}, {\"id\": \"htTp0001\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Plan a Trip\", \"col\": 3}}, {\"id\": \"htTp0002\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Trip Plans\", \"col\": 3}}, {\"id\": \"htRp0007\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Delivery Trips\", \"col\": 3}}, {\"id\": \"htTp0003\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Vehicles\", \"col\": 3}}, {\"id\": \"htSpc005\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"htHead05\", \"type\": \"header\", \"data\": {\"text\": \"\\u003cspan class=\\\"h4\\\"\\u003e\\u003cb\\u003eRequests to approve\\u003c/b\\u003e\\u003c/span\\u003e\", \"col\": 12}}, {\"id\": \"htRq0001\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Leave Requests\", \"col\": 3}}, {\"id\": \"htRq0002\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Expense Claims\", \"col\": 3}}, {\"id\": \"htSpc004\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"htHead03\", \"type\": \"header\", \"data\": {\"text\": \"\\u003cspan class=\\\"h4\\\"\\u003e\\u003cb\\u003eReports\\u003c/b\\u003e\\u003c/span\\u003e\", \"col\": 12}}, {\"id\": \"htRp0001\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Daily Distance\", \"col\": 3}}, {\"id\": \"htRp0002\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Trips\", \"col\": 3}}, {\"id\": \"htRp0003\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Stops\", \"col\": 3}}, {\"id\": \"htRp0004\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Speeding\", \"col\": 3}}, {\"id\": \"htRp0005\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Place Visits\", \"col\": 3}}, {\"id\": \"htRp0006\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Monthly Attendance\", \"col\": 3}}, {\"id\": \"htSpc003\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"htHead02\", \"type\": \"header\", \"data\": {\"text\": \"\\u003cspan class=\\\"h4\\\"\\u003e\\u003cb\\u003eSetup\\u003c/b\\u003e\\u003c/span\\u003e\", \"col\": 12}}, {\"id\": \"htSc0001\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Devices & People\", \"col\": 3}}, {\"id\": \"htSc0002\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Add Device\", \"col\": 3}}, {\"id\": \"htSc0005\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Places\", \"col\": 3}}, {\"id\": \"htSc0003\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"HiperTracker Settings\", \"col\": 3}}]",
+  "custom_blocks": [
+   {
+    "custom_block_name": "HiperTracker Live Map",
+    "label": "HiperTracker Live Map"
+   },
+   {
+    "custom_block_name": "HiperTracker Attendance Today",
+    "label": "HiperTracker Attendance Today"
+   },
+   {
+    "custom_block_name": "HiperTracker Dashboard",
+    "label": "HiperTracker Dashboard"
+   },
+   {
+    "custom_block_name": "HiperTracker Console",
+    "label": "HiperTracker Console"
+   }
+  ],
+  "docstatus": 0,
+  "hide_custom": 0,
+  "icon": "map",
+  "idx": 3,
+  "indicator_color": "green",
+  "is_hidden": 0,
+  "label": "HiperTracker",
+  "link_type": "DocType",
+  "links": [],
+  "module": "HiperTracker",
+  "name": "HiperTracker",
+  "number_cards": [],
+  "public": 1,
+  "quick_lists": [],
+  "roles": [
+   {
+    "role": "System Manager"
+   },
+   {
+    "role": "HiperTracker Manager"
+   },
+   {
+    "role": "HiperTracker User"
+   }
+  ],
+  "sequence_id": 2.0,
+  "shortcuts": [
+   {
+    "color": "Blue",
+    "doc_view": "List",
+    "label": "Devices & People",
+    "link_to": "HiperTracker Device",
+    "type": "DocType"
+   },
+   {
+    "color": "Green",
+    "doc_view": "",
+    "label": "Add Device",
+    "type": "URL",
+    "url": "/app/hipertracker-device/new"
+   },
+   {
+    "color": "Grey",
+    "doc_view": "",
+    "label": "HiperTracker Settings",
+    "link_to": "HiperTracker Settings",
+    "type": "DocType"
+   },
+   {
+    "color": "Cyan",
+    "doc_view": "List",
+    "label": "Places",
+    "link_to": "HiperTracker Geofence",
+    "type": "DocType"
+   },
+   {
+    "color": "Blue",
+    "doc_view": "",
+    "label": "Daily Distance",
+    "link_to": "HiperTracker Daily Distance",
+    "report_ref_doctype": "HiperTracker Position",
+    "type": "Report"
+   },
+   {
+    "color": "Blue",
+    "doc_view": "",
+    "label": "Trips",
+    "link_to": "HiperTracker Trips",
+    "report_ref_doctype": "HiperTracker Position",
+    "type": "Report"
+   },
+   {
+    "color": "Purple",
+    "doc_view": "",
+    "label": "Stops",
+    "link_to": "HiperTracker Stops",
+    "report_ref_doctype": "HiperTracker Position",
+    "type": "Report"
+   },
+   {
+    "color": "Red",
+    "doc_view": "",
+    "label": "Speeding",
+    "link_to": "HiperTracker Speeding",
+    "report_ref_doctype": "HiperTracker Position",
+    "type": "Report"
+   },
+   {
+    "color": "Cyan",
+    "doc_view": "",
+    "label": "Place Visits",
+    "link_to": "HiperTracker Place Visits",
+    "report_ref_doctype": "HiperTracker Geofence Visit",
+    "type": "Report"
+   },
+   {
+    "color": "Green",
+    "doc_view": "",
+    "label": "Monthly Attendance",
+    "link_to": "Monthly Attendance Sheet",
+    "report_ref_doctype": "Attendance",
+    "type": "Report"
+   },
+   {
+    "color": "Orange",
+    "doc_view": "List",
+    "label": "Delivery Trips",
+    "link_to": "Delivery Trip",
+    "type": "DocType"
+   },
+   {
+    "color": "Green",
+    "doc_view": "",
+    "label": "Plan a Trip",
+    "type": "URL",
+    "url": "/app/hipertracker-trip-plan/new"
+   },
+   {
+    "color": "Blue",
+    "doc_view": "List",
+    "label": "Trip Plans",
+    "link_to": "HiperTracker Trip Plan",
+    "type": "DocType"
+   },
+   {
+    "color": "Orange",
+    "doc_view": "List",
+    "label": "Vehicles",
+    "link_to": "Vehicle",
+    "type": "DocType"
+   },
+   {
+    "color": "Purple",
+    "doc_view": "List",
+    "label": "Leave Requests",
+    "link_to": "Leave Application",
+    "stats_filter": "[[\"Leave Application\",\"status\",\"=\",\"Open\",false]]",
+    "type": "DocType"
+   },
+   {
+    "color": "Green",
+    "doc_view": "List",
+    "label": "Expense Claims",
+    "link_to": "Expense Claim",
+    "stats_filter": "[[\"Expense Claim\",\"approval_status\",\"=\",\"Draft\",false],[\"Expense Claim\",\"docstatus\",\"=\",0,false]]",
+    "type": "DocType"
+   }
+  ],
+  "standard": 0,
+  "title": "HiperTracker",
+  "type": "Workspace"
+ }
+]
